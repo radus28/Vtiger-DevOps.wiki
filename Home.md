@@ -1,7 +1,7 @@
 #  Developer Training WIKI
 Welcome to the vt.training wiki! The code base used here is a custom version of vtiger CRM framework. This WIKI pages are suitable for developers or software engineers with experience in PHP. Please follow below references in SAME ORDER
 
-* [Installation](https://github.com/radus28/vt.training/wiki/Setup-&-Features) 
+* [Installation](https://github.com/radus28/vt.training/wiki/Installation) 
 
 * Functionalities - Refer below videos
 
