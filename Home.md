@@ -8,6 +8,6 @@ Welcome to the vt.training wiki! The code base used here is a custom version of 
   * [Part I](https://www.myqnapcloud.com/smartshare/6f2gi128np2m2695970236zd_6lMU2WJ)
   * [Part II](https://www.myqnapcloud.com/smartshare/6f2gi128np2m2695970236zd_6MaCMWZ)
 
-* [Development Basics](https://github.com/radus28/vt.training/wiki/CRM-Development)
+* [Development Basics](https://github.com/radus28/vt.training/wiki/Development-Basics)
 
 * [Sample Scripts](https://github.com/radus28/vt.training/blob/master/README.md)
