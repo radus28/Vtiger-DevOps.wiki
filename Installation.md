@@ -1,7 +1,18 @@
 The  app used here is LIKE a fork of VTIGER CRM. As the original source was called as "CRM" though it is called here too as 'CRM'. But mostly it is used as multi purpose app framework to build different business models.
 
 
- * Setup a  LAMP(Linux Apache MySQL and PHP)  stack in your workstation  (MySQL 8, PHP7.1)
+ * Setup a Developer workstation. Also do below steps
+ 
+   * Ubuntu 20.04 LTS
+   * [Installing LAMP](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-20-04)
+   * [Installing Docker](https://docs.docker.com/engine/install/ubuntu/) - Also install `docker-compose` too
+   * Skype for Ubuntu
+   * Microsoft Team for Ubuntu
+   * FileZilla
+   * Netbeans for PHP
+   * Chrome (Default development browser should be Firefox developer version)
+   * [Installing Adminer](https://www.cyberciti.biz/faq/how-to-install-adminer-on-ubuntu-20-04-lts/#Installing_Adminer)
+
  * Install these [PHP Libraries](https://github.com/radus28/vt.training/wiki/Server-Requirments#php-extensions) 
  * Download Build from https://drive.google.com/open?id=1kDL5zSVQbku8PlQ5T5E_y9CQyRFARpDR
  * Extract it  into you web server root (Example /var/www/html )
