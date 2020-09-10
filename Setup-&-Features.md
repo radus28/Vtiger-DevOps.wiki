@@ -1,4 +1,4 @@
-The  app used here is a fork of vtiger CRM. As the original source was called as "CRM" though it is called here too as 'CRM'. But mostly it is used as multi purpose app framework to build different business models.
+The  app used here is LIKE a fork of VTIGER CRM. As the original source was called as "CRM" though it is called here too as 'CRM'. But mostly it is used as multi purpose app framework to build different business models.
 
 
  * Setup a  LAMP(Linux Apache MySQL and PHP)  stack in your workstation  (MySQL 8, PHP7.1)
