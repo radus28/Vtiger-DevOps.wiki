@@ -3,7 +3,7 @@ The  app used here is LIKE a fork of VTIGER CRM. As the original source was call
 
  * Setup a  LAMP(Linux Apache MySQL and PHP)  stack in your workstation  (MySQL 8, PHP7.1)
  * Install these [PHP Libraries](https://github.com/radus28/vt.training/wiki/Server-Requirments#php-extensions) 
- * Download Source from https://drive.google.com/open?id=1kDL5zSVQbku8PlQ5T5E_y9CQyRFARpDR
+ * Download Build from https://drive.google.com/open?id=1kDL5zSVQbku8PlQ5T5E_y9CQyRFARpDR
  * Extract it  into you web server root (Example /var/www/html )
  * In terminal, navigate to folder "/var/www/html/v72terminal" 
  * Run "sudo sh refresh72.sh" (This will install the CRM base version)
