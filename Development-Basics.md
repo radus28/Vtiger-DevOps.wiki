@@ -1,4 +1,3 @@
-# Development   Customising and Extending functionalities
 
 As the original source was referred as "CRM" though it is called as same here. But mostly it is used as multi purpose app framework to build different business models.
 
