@@ -10,7 +10,7 @@ This app's architecture is HMVC (Hierarchical Model View Controller).  It has mo
 
 ## Modules
 
-Modules are grouped "Entities" in this App. Example Student is an entity in a Student Management System (consider ER Diagram concepts).  modules are classified as
+Modules are actually "Entities" in this App. For example, Student is an entity of a Student Management System (consider ER Diagram concepts).  modules are classified as
 
  * Entity module - Just to store entity information such as Contacts, Student etc..
  * Extension module - Just to add a functionality to the app. Eg, Email, SMS, Print,  Generate PDF etc
