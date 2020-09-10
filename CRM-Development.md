@@ -1,6 +1,12 @@
 # CRM Development
 
-CRM was a fork of vtiger CRM. It is an HMVC (Hierarchical Model View Controller)  app.  It is modularization so it has several standard modules such as Contacts, Products, Invoices and Vendors. This App can be expanded and customized to match any business requirements by adding  modules (Custom Modules), workflows and several other functionalities
+The CRM app used here is a fork of vtiger CRM. As the original source was called as "CRM" though it is called here too as 'CRM'. But mostly it is used as multi purpose app framework to build different business models.
+
+This app's architecture is HMVC (Hierarchical Model View Controller).  It has modularization and it has several standard modules such as Contacts, Products, Invoices and Vendors. This App can be  customized to match wide range of business models. The customization can be done by
+ *  Adding  modules (Custom Modules)
+ *  workflows 
+ *  Extensions/plugins
+ *  Several other functionalities. Example Mail scanner, web forms, portal , LDAP(SSO), Asterisk(Phone system) etc
 
 ## Modules
 
