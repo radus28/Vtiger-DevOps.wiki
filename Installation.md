@@ -17,7 +17,7 @@ The  app used here is LIKE a fork of VTIGER CRM. As the original source was call
  * Download Build from https://drive.google.com/open?id=1kDL5zSVQbku8PlQ5T5E_y9CQyRFARpDR
  * Extract it  into you web server root (Example /var/www/html )
  * In terminal, navigate to folder "/var/www/html/v72terminal" 
- * Run "sudo sh refresh72.sh" (This will install the CRM base version)
+ * Run `sudo sh refresh72.sh` (This will install the CRM base version)
     (Depends on user permission you may avoid "sudo")
  * below questions will be asked
 
