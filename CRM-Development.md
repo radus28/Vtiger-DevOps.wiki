@@ -15,26 +15,45 @@ To add new modules with a specific business requirements, follow steps in below 
 
 [How to create a basic module](https://drive.google.com/file/d/1kPZgr2-8RYTls0Jug9AmKYejZKBokO4w/view?usp=sharing)
 
-### Adding fields to module
+
 Any number of fields can be created under each module
 
 [How to add a custom field](https://drive.google.com/file/d/1hoAOF8rXYhHw_WeftzqwqL4jF_YIulsq/view?usp=sharing)
 
+### Adding Picklist to module
+Picklists are just managed drop downs.
+
 [How to add a custom picklist field](https://drive.google.com/file/d/1Rss3dS017HD_0N-Nbu7lLwi5_MKWLI7A/view?usp=sharing)
 
 ### Set Related module (Related Tab) to a module
+
+Related modules are just 1:M or M:M Relationship. Example  Contact can have Invoices (1:M). 
+
 [How to add a Related Modules](https://drive.google.com/file/d/1CBvD-f4bWTIUvCWUrhg5AnCrrOfpb9ze/view?usp=sharing)
 
 ## Workflows
-Create workflows :  Settings > Automation > Workflows,  Choose module, then click "Add Workflow" button
+Workflows are used to automate Business Processes. Example, approving a Purchase order to send supplies.
+
+Create workflows :  Settings > Automation > Workflows,  Choose module, then click "Add Workflow" button.
+
 ### Update fields
+An entity module's fields can be auto populated / updated when a workflow condition is met
+
 [How to add a workflow - Update field](https://drive.google.com/file/d/13R3TJDuqfn4kKl0-bpwXt7x7RW4QJHiM/view?usp=sharing)
 
 ### Send email
+
+Emails can be sent through workflows
+
 [How to add a Workflow - Send email](https://drive.google.com/file/d/11VUR5o1IauQcrV47S6I-k3EZtP25WeJw/view?usp=sharing)
 
 ### Create Entity
-// update content
+
+// pending content
+
 ### Custom function
-Use below script to register a custom function
+
+Custom functions are jsut PHP functions which can be executed when a workflow condition is met.Use below script to register a custom function.
 https://github.com/radus28/vt.training/tree/master/register-customfunctions
+
+_Happy coding _:)
