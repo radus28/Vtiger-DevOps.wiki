@@ -62,4 +62,10 @@ Emails can be sent through workflows
 Custom functions are just PHP functions which can be executed when a workflow condition is met.Use below script to register a custom function.
 https://github.com/radus28/vt.training/tree/master/register-customfunctions
 
+## Further References
+
+* [Code Guide](https://www.myqnapcloud.com/smartshare/6f2gi128np2m2695970236zd_6cPMria)
+* [Database Schema](https://www.myqnapcloud.com/smartshare/6f2gi128np2m2695970236zd_61eZm9W)
+
+
 _Happy coding _:)
