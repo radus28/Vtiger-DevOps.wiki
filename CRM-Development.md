@@ -10,14 +10,14 @@ This app's architecture is HMVC (Hierarchical Model View Controller).  It has mo
 
 ## Modules
 
-Modules are actually "Entities" in this App. For example, Student is an entity of a Student Management System (consider ER Diagram concepts).  modules are classified as
+Modules are actually "Entities" in this App. For example, Student is an entity of a Student Management System (just ER Diagram concept).  modules are classified as
 
  * Entity module - Just to store entity information such as Contacts, Student etc..
  * Extension module - Just to add a functionality to the app. Eg, Email, SMS, Print,  Generate PDF etc
 
 ## Creating custom module
 
-To add new modules with a specific business requirements, follow steps in below video.  In this video a sample module named "test" and rename it to "Branches". The idea here is to create a module under "Organization" module as branches.
+To add new module for specific business requirements,  steps are shown in below video.  In the video a sample module named "test" is used. Steps are shown to rename it into "Branches" module. It will create a sub module under "Organization" module as branche.
 
 [How to create a basic module](https://drive.google.com/file/d/1kPZgr2-8RYTls0Jug9AmKYejZKBokO4w/view?usp=sharing)
 
@@ -59,7 +59,7 @@ Emails can be sent through workflows
 
 ### Custom function
 
-Custom functions are jsut PHP functions which can be executed when a workflow condition is met.Use below script to register a custom function.
+Custom functions are just PHP functions which can be executed when a workflow condition is met.Use below script to register a custom function.
 https://github.com/radus28/vt.training/tree/master/register-customfunctions
 
 _Happy coding _:)
