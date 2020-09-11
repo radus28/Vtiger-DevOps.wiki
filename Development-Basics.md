@@ -60,6 +60,7 @@ Emails can be sent through workflows
 
 Custom functions are just PHP functions which can be executed when a workflow condition is met.Use below script to register a custom function.
 https://github.com/radus28/vt.training/tree/master/register-customfunctions
+[How to add a Workflow Using Custom Function](https://drive.google.com/file/d/1q3MBNyRlQCYoB4-A9hW6c0HnJPE0BPzV/view?usp=sharing)
 
 ## Further References
 
