@@ -20,6 +20,7 @@ To add new module for specific business requirements,  steps are shown in below 
 
 [How to create a basic module](https://drive.google.com/file/d/1kPZgr2-8RYTls0Jug9AmKYejZKBokO4w/view?usp=sharing)
 
+[Download Sample Module](https://drive.google.com/file/d/1cjDCHfck9dHrZqr6WTjCYKmibh7wwpGs/view?usp=sharing)
 
 Any number of fields can be created under each module
 
