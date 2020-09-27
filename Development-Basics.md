@@ -7,6 +7,13 @@ This app's architecture is HMVC (Hierarchical Model View Controller).  It has mo
  *  Extensions/plugins
  *  Several other functionalities. Example Mail scanner, web forms, portal , LDAP(SSO), Asterisk(Phone system) etc
 
+## Understanding Code
+Following materials provide basic understanding of Code and data structures. Anyway you have to deep dive to get sufficient experience on coding
+
+* [Code Guide](https://www.myqnapcloud.com/smartshare/6f2gi128np2m2695970236zd_6cPMria)
+* [Database Schema](https://www.myqnapcloud.com/smartshare/6f2gi128np2m2695970236zd_61eZm9W)
+
+
 ## Modules
 
 Modules are actually "Entities" in this App. For example, Student is an entity of a Student Management System (just ER Diagram concept).  modules are classified as
@@ -64,10 +71,8 @@ https://github.com/radus28/vt.training/tree/master/register-customfunctions
 
 [How to add a Workflow Using Custom Function](https://drive.google.com/file/d/1q3MBNyRlQCYoB4-A9hW6c0HnJPE0BPzV/view?usp=sharing)
 
-## Further References
 
-* [Code Guide](https://www.myqnapcloud.com/smartshare/6f2gi128np2m2695970236zd_6cPMria)
-* [Database Schema](https://www.myqnapcloud.com/smartshare/6f2gi128np2m2695970236zd_61eZm9W)
+
 
 
 _Happy coding _:)
