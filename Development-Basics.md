@@ -10,8 +10,8 @@ This app's architecture is HMVC (Hierarchical Model View Controller).  It has mo
 ## Understanding Code
 Following materials provide basic understanding of Code and data structures. Anyway you have to deep dive to get sufficient experience on coding
 
-* [Code Guide](https://www.myqnapcloud.com/smartshare/6f2gi128np2m2695970236zd_6cPMria)
-* [Database Schema](https://www.myqnapcloud.com/smartshare/6f2gi128np2m2695970236zd_61eZm9W)
+* [Code Guide](https://drive.google.com/file/d/1aKFXiVvpg5zeQZSQyEMbGEMVDdTnIhB5/view?usp=sharing)
+* [Database Schema](https://drive.google.com/file/d/1I-CxWYhPxmYP2DJn5ltu1cbMj9O6c2bo/view?usp=sharing)
 
 
 ## Modules
