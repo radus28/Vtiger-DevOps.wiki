@@ -5,8 +5,8 @@ Welcome to the vt.training wiki! The code base used here is a custom version of 
 
 * Functionalities - Refer below videos
 
-  * [Part I](https://www.myqnapcloud.com/smartshare/6f2gi128np2m2695970236zd_6lMU2WJ)
-  * [Part II](https://www.myqnapcloud.com/smartshare/6f2gi128np2m2695970236zd_6MaCMWZ)
+  * [Part I](https://drive.google.com/file/d/1XnZqFp7_5eDixhTZYq-1b1ofa6Dbz5U0/view?usp=sharing)
+  * [Part II](https://drive.google.com/file/d/1XnZqFp7_5eDixhTZYq-1b1ofa6Dbz5U0/view?usp=sharing)
 
 * [Development Basics](https://github.com/radus28/vt.training/wiki/Development-Basics)
 
