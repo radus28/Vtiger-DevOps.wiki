@@ -2,18 +2,25 @@
 You may try below tasks before starting coding with CRM app
 
 ## Custom UIType
-   1. Design a custom UI Type which accepts a video youtube **embeded** player in Editview of the record
-   2. In Detail view, it should provide a way to play the youtube embedded video.
+   1. Design a custom UIType which accepts a video YouTube  URL in **Editview** of the record,
 
-       Example 
+       Editview
 
-     In Edit view
-          
-  ![http://cdn.radus28.com/media/uitype1.png](http://cdn.radus28.com/media/uitype1.png)
+         ![http://cdn.radus28.com/media/uitype1.png](http://cdn.radus28.com/media/uitype1.png) 
 
-     In Details View
-              
-  ![http://cdn.radus28.com/media/youtube.png](http://cdn.radus28.com/media/youtube.png)
+       Example URL       
+
+          `https://www.youtube.com/embed/VIDEO_ID`
+
+   2. In Detail view, it should be possible to play the video in YouTube **embedded** player.
+
+         ![http://cdn.radus28.com/media/youtube.png](http://cdn.radus28.com/media/youtube.png)
+
+       You may use Iframes to embede. Example
+
+      `<iframe id="ytplayer" type="text/html" width="640" height="360"
+  src="https://www.youtube.com/embed/M7lc1UVf-VE?autoplay=1&origin=http://example.com"
+  frameborder="0"></iframe>`
 
 Reference  [https://drive.google.com/file/d/1L8cn_gbyeUvPSuSMSD4lBz83cCmBBeuA/view?usp=sharing](https://drive.google.com/file/d/1L8cn_gbyeUvPSuSMSD4lBz83cCmBBeuA/view?usp=sharing)
 (Note, in this reference custom uitype 'photo'  is described for example, not youtube embeded)
