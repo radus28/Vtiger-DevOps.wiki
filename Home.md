@@ -11,3 +11,5 @@ Welcome to the vt.training wiki! The code base used here is a custom version of 
 * [Development Basics](https://github.com/radus28/vt.training/wiki/Development-Basics)
 
 * [Sample Scripts](https://github.com/radus28/vt.training/blob/master/README.md)
+
+* [Trial Tasks](https://github.com/radus28/vt.training/wiki/Trial-Tasks)
