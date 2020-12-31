@@ -2,7 +2,7 @@
 You may try below tasks before starting coding with CRM app
 
 ## Custom UIType
-   1. Design a custom UIType which accepts a video YouTube  URL in **Editview** of the record,
+   1. Design a custom UIType which accepts a  YouTube Video URL when editing record in **Editview** 
 
        Editview
 
@@ -12,7 +12,7 @@ You may try below tasks before starting coding with CRM app
 
           `https://www.youtube.com/embed/VIDEO_ID`
 
-   2. In Detail view, it should be possible to play the video in YouTube **embedded** player.
+   2. After saving, In Detail view, it should be possible to play the video in YouTube **embedded** player.
 
          ![http://cdn.radus28.com/media/youtube.png](http://cdn.radus28.com/media/youtube.png)
 
@@ -23,4 +23,4 @@ You may try below tasks before starting coding with CRM app
   frameborder="0"></iframe>`
 
 Reference  [https://drive.google.com/file/d/1L8cn_gbyeUvPSuSMSD4lBz83cCmBBeuA/view?usp=sharing](https://drive.google.com/file/d/1L8cn_gbyeUvPSuSMSD4lBz83cCmBBeuA/view?usp=sharing)
-(Note, in this reference custom uitype 'photo'  is described for example, not youtube embeded)
+(Note, in this example  uitype 'photo'  is described for example, not YouTube )
