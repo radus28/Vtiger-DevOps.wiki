@@ -8,6 +8,12 @@ Any relevant Linux distributions suitable to run Production level LAMP stack, su
 
 * CentOs 8.0
 * Ubuntu 20.04
+
+Configuration
+
+* Memory - 4GB (Minimum)
+* Disk - 256GB SSD or upper
+* Server Hardware / Cloud platform
  
 ## MySQL / MariaDb
 
@@ -53,7 +59,13 @@ Adjust php.ini
 
 ## Apache / nginx
 
+### Apach
 Note Apache is recommended by vtiger, but nginx should work. You may have to tweak few things.
+
+* Mod_security - Either disable or configure to access vtiger REST API and 3 party integerations, such as Xero, MyOB, Google, Dropbox etc
+* SSL
+
+### Nginx
  Refer 
 
 [ https://discussions.vtiger.com/discussion/191721/installing-vtiger-on-nginx-ubuntu-18]( https://discussions.vtiger.com/discussion/191721/installing-vtiger-on-nginx-ubuntu-18)
