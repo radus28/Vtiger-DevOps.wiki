@@ -1,5 +1,8 @@
 #  Developer  WIKI
-Welcome to the vt.training wiki! The code base used here is a custom version of vtiger CRM framework. This WIKI pages are suitable for developers or software engineers with experience in PHP. Please follow below references in SAME ORDER
+
+Welcome to the Vtiger Development wiki! The code base used here is a custom version of vtiger CRM framework. This WIKI pages are suitable for developers or software engineers with experience in PHP. Please follow below references in SAME ORDER
+
+## Development Knowledge Sharing
 
 * [Installation](https://github.com/radus28/vt.training/wiki/Installation) 
 
@@ -13,3 +16,7 @@ Welcome to the vt.training wiki! The code base used here is a custom version of 
 * [Sample Scripts](https://github.com/radus28/vt.training/blob/master/README.md)
 
 * [Trial Tasks](https://github.com/radus28/vt.training/wiki/Trial-Tasks)
+
+## Production Environment
+
+Refer [https://github.com/radus28/Vtiger-DevOps/wiki/Vtiger-Production-Server-configuration](https://github.com/radus28/Vtiger-DevOps/wiki/Vtiger-Production-Server-configuration)
