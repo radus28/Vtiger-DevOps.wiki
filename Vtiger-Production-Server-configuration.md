@@ -6,13 +6,13 @@ Below are basic configuration for a Vtiger production level environment.
 
 Any relevant Linux distributions suitable to run Production level LAMP stack, such as
 
-* CentOs 8.0
+* CentOs 7.0
 * Ubuntu 20.04
 
 Configuration
 
-* Memory - 4GB (Minimum)
-* Disk - 256GB SSD or upper
+* Memory - 6GB (Minimum)
+* Disk - 256GB SSD/m.2 or more
 * Server Hardware / Cloud platform
  
 ## MySQL / MariaDb
