@@ -5,6 +5,8 @@ The  app used here is LIKE a fork of VTIGER CRM. As the original source was call
  
    * Ubuntu 20.04 LTS
    * [Installing LAMP](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-20-04)
+       * (Use PHP 7.3 or 7.4)
+       * (MySQL 5.7.x) - set sql_mode='' in my.cnf
    * [Installing Docker](https://docs.docker.com/engine/install/ubuntu/) - Also install `docker-compose` too
    * Skype for Ubuntu
    * Microsoft Team for Ubuntu
