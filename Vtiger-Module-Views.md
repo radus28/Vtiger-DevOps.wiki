@@ -8,13 +8,13 @@ There are five types of views in a module
 5. Related List
     
 
-### For an Example : Marketing Block have four modules
+### For an Example : Marketing Block has four modules
 1. Organization 
 2. Contacts
 3. Leads
 4. Campaign
 
-I picked **contact** module to explain
+I pick **contact** module to explain
 
 ## List View
 This is the List View of the Contact Module
@@ -39,6 +39,7 @@ We can view all the fields of the record.
 
 ## Related List
 Related Lists are Linked with a reference field in the Module.
+
 Example : Organization Module is a related module of contact module so Contact has a reference field called Organization name which is linked to Organization module.
 ![Reference Field](http://cdn.radus28.com/media/train/Reference%20Field.png)
 ![Related List View](http://cdn.radus28.com/media/train/Related%20List%20View.png)
