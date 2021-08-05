@@ -13,7 +13,10 @@ Welcome to the Vtiger Development wiki! The code base used here is a custom vers
     * [Part I](https://drive.google.com/file/d/1El5eiZ3EqXHQzX6fw_BLTTxsDKx5TCp3/view?usp=sharing)
     * [Part II](https://drive.google.com/file/d/1XnZqFp7_5eDixhTZYq-1b1ofa6Dbz5U0/view?usp=sharing)
 
-* [Development Basics](https://github.com/radus28/vt.training/wiki/Development-Basics)
+* Developer Documents
+  * [Development Basics](https://github.com/radus28/vt.training/wiki/Development-Basics)
+  * [Request and Routing](https://github.com/radus28/Vtiger-DevOps/wiki/Vtiger-Request-&-Routing)
+  * [MVC and Module structure](https://github.com/radus28/Vtiger-DevOps/wiki/MVC-and-Module-Structure)
 
 * [Sample Scripts](https://github.com/radus28/vt.training/blob/master/README.md)
 
