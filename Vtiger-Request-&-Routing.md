@@ -2,18 +2,18 @@
 As a web app, it is  routed through URLs.  
 * Every request calls _index.php_
 * Each URL is composed of any combination of below components
-  ** module (mandatory) - the element/module to load
-  ** view (Optional) - If a view is requested
-  ** action (Controllers)(Optional) - ONLY to perform an action, example, Save , delete, update
-  ** app - It can be parent module (Parenttab). Example,  MARKETING, SALES, SUPPORT
-  ** mode(Optional) - a sub mode to actions or views.
-  ** record (Optional) - If a record's edit view is requested
+  * module (mandatory) - the element/module to load
+  * view (Optional) - If a view is requested
+  * action (Controllers)(Optional) - ONLY to perform an action, example, Save , delete, update. 
+  * app - It can be parent module (Parenttab). Example,  MARKETING, SALES, SUPPORT
+  * mode(Optional) - a sub mode to actions or views.
+  * record (Optional) - If a record's edit view is requested
 
 Examples of URL
-1. /index.php?module=Accounts&view=List&app=MARKETING - Loads Organizations (Accounts) Listview
-2. /index.php?module=Contacts&view=Detail&record=16&app=MARKETING - Loads Contacts Detailview
-3. /index.php?module=Contacts&view=Detail&record=16&mode=showDetailViewByMode&requestMode=summary&tab_label=Contact Summary&app=MARKETING - shows Summary view of Contacts (Alternative to Detailview)
-4. /index.php?module=Contacts&view=Edit&record=16&app=MARKETING - Loads edit view of a contact record
+1. _/index.php?module=Accounts&view=List&app=MARKETING_ - Loads Organizations (Accounts) Listview
+2. _/index.php?module=Contacts&view=Detail&record=16&app=MARKETING_ - Loads Contacts Detailview
+3. _/index.php?module=Contacts&view=Detail&record=16&mode=showDetailViewByMode&requestMode=summary&tab_label=Contact Summary&app=MARKETIN_G - shows Summary view of Contacts (Alternative to Detailview)
+4._ /index.php?module=Contacts&view=Edit&record=16&app=MARKETING_ - Loads edit view of a contact record
 
 The route begins at index.php code block
 
@@ -64,8 +64,16 @@ The classes used to route any requests into vtiger app
   1. Login validation
   2. HTTPS validation
   3. Then loading Handlers, which is either a Controller or View class
-  4. Finally routes to relevant Handler, which will response with contents via Smarty Templates
+  4. Finally routes to relevant Handler, which will response with contents via [Smarty Templates](https://www.smarty.net/)
 
-##
+## Modules
+![Module Structure](http://cdn.radus28.com/media/train/Module%20Structure.png)
+1. Modules are organized into Hierarchical MVC pattern under 'modules' folder
+2. Each modules have MVC structure (Models, Views, Actions) OR Sub modules
+3. Parent module is **Vtiger**. It works as Base module as well as fallback module.
+4. Each Module type composed of _Modulename_Type_ClassName_.  Example **_Contacts_Save_Action_**
+5. When an action or view not found inside specific module, it is fetched from Vtiger module.
+
+
 
 
