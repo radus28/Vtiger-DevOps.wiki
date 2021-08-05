@@ -10,10 +10,21 @@ As a web app, it is  routed through URLs.
   * record (Optional) - To load a Single record view such as edit / detail view 
 
 Examples of URL
-1. _/index.php?module=Accounts&view=List&app=MARKETING_ - Loads Organizations (Accounts) Listview
-2. _/index.php?module=Contacts&view=Detail&record=16&app=MARKETING_ - Loads Contacts Detailview
-3. _/index.php?module=Contacts&view=Detail&record=16&mode=showDetailViewByMode&requestMode=summary&tab_label=Contact Summary&app=MARKETIN_G - shows Summary view of Contacts (Alternative to Detailview)
-4._ /index.php?module=Contacts&view=Edit&record=16&app=MARKETING_ - Loads edit view of a contact record
+1. _/index.php?module=Accounts&view=List&app=MARKETING_ -
+   
+ - Loads Organizations (Accounts) Listview
+
+2. _/index.php?module=Contacts&view=Detail&record=16&app=MARKETING_ - 
+
+ - Loads Contacts Detailview
+
+3. _/index.php?module=Contacts&view=Detail&record=16&mode=showDetailViewByMode&requestMode=summary&tab_label=Contact Summary&app=MARKETIN_G 
+
+- shows Summary view of Contacts (Alternative to Detailview)
+
+4. _ /index.php?module=Contacts&view=Edit&record=16&app=MARKETING_ 
+
+- Loads edit view of a contact record
 
 The route begins at index.php code block
 
