@@ -2,7 +2,13 @@
 ## Modules
 
 1. Modules are organized into Hierarchical MVC pattern under 'modules' folder
-2. Each module can have MVC structure (Models, Views, Actions) **OR** Sub modules
+2. Each module can have either one of 
+   1. MVC structure 
+      1. Models
+      2. Views
+      3. Actions (Controllers) 
+   2. Sub modules
+
 3. Parent module is always **Vtiger**. It works as Base module as well as fallback module.
 4. Each Module class  composed of _Modulename_Type_ClassName_.  Example **_Contacts_Save_Action_**
 5. When an action or view not found inside specific module folder, it is fetched from Vtiger module as fallback. You can see [How fall back works](http://cdn.radus28.com/media/train/How%20vtiger%20fallback%20module%20works.webm).
@@ -13,14 +19,14 @@
 
 Inventory Module is an Entity modules , but logically grouping  modules like "Quotes","Invoice", "SalesOrder" and "PurchaseOrder"  as sub modules.
 
-These Inventory Modules have **Line Item block**, which is a special blocks to Include **Products**
+Inventory Modules have **Line Item block**, which is a special blocks to Include **Products**.
 
-Examples
-* Entity - Contacts, Products, Organizations, Opportunities, Projects, vendors
-* Inventory - Quotes, Invoice, PurchaseOrder
+Examples 
+* Entity modules - Contacts, Products, Organizations, Opportunities, Projects, vendors
+* Inventory modules - Quotes, Invoice, PurchaseOrder, SalesOrder
 
 
-Check __modules/Inventory/actions/Save.php__ it is an Extended class of __modules/Vtiger/actions/Save.php__ as shown below
+See __modules/Inventory/actions/Save.php__  which is an Extended class of __modules/Vtiger/actions/Save.php__ as shown below
 
 `class Inventory_Save_Action extends Vtiger_Save_Action { .. }`
 
@@ -28,11 +34,11 @@ Same way __modules/Quotes/actions/Save.php__ is an extended of __modules/Invento
 
 `class Quotes_Save_Action extends Inventory_Save_Action {..}`
 
-Since Vtiger is the parent module the class hierachy goes like
+Since Vtiger is the parent module the class hierarchy goes like
 
-> Vtiger -> Inventory -> Quotes | Sales Order | Invoice | Purchas Order
+> Vtiger -> Inventory -> Quotes | Sales Order | Invoice | PurchaseOrder
 
-For other Entity Modules it is
+For  Entity Modules it is
 
 > Vtiger ->  Contacts | Leads | Organizations | .....
 
