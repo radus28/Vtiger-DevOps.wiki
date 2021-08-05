@@ -7,9 +7,11 @@ Welcome to the Vtiger Development wiki! The code base used here is a custom vers
 * [Installation](https://github.com/radus28/vt.training/wiki/Installation) 
 
 * Functionalities - Refer below videos
-
-  * [Part I](https://drive.google.com/file/d/1El5eiZ3EqXHQzX6fw_BLTTxsDKx5TCp3/view?usp=sharing)
-  * [Part II](https://drive.google.com/file/d/1XnZqFp7_5eDixhTZYq-1b1ofa6Dbz5U0/view?usp=sharing)
+  * [Modules](https://github.com/radus28/Vtiger-DevOps/wiki/Vtiger-Modules)
+  * [Record Views](https://github.com/radus28/Vtiger-DevOps/wiki/Vtiger-Module-Views)
+  * Check below videos of visual demonstration
+    * [Part I](https://drive.google.com/file/d/1El5eiZ3EqXHQzX6fw_BLTTxsDKx5TCp3/view?usp=sharing)
+    * [Part II](https://drive.google.com/file/d/1XnZqFp7_5eDixhTZYq-1b1ofa6Dbz5U0/view?usp=sharing)
 
 * [Development Basics](https://github.com/radus28/vt.training/wiki/Development-Basics)
 
