@@ -7,7 +7,7 @@ As a web app, it is  routed through URLs.
   * action (Controllers)(Optional) - ONLY to perform an action, example, Save , delete, update. 
   * app - It can be parent module (Parenttab). Example,  MARKETING, SALES, SUPPORT
   * mode(Optional) - a sub mode to actions or views.
-  * record (Optional) - If a record's edit view is requested
+  * record (Optional) - To load a Single record view such as edit / detail view 
 
 Examples of URL
 1. _/index.php?module=Accounts&view=List&app=MARKETING_ - Loads Organizations (Accounts) Listview
@@ -72,7 +72,7 @@ The classes used to route any requests into vtiger app
 2. Each modules have MVC structure (Models, Views, Actions) OR Sub modules
 3. Parent module is **Vtiger**. It works as Base module as well as fallback module.
 4. Each Module type composed of _Modulename_Type_ClassName_.  Example **_Contacts_Save_Action_**
-5. When an action or view not found inside specific module, it is fetched from Vtiger module.
+5. When an action or view not found inside specific module, it is fetched from Vtiger module. You can see [How fall back works](http://cdn.radus28.com/media/train/How%20vtiger%20fallback%20module%20works.webm).
 
 
 
