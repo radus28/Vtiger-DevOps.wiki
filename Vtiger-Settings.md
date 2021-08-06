@@ -119,16 +119,16 @@ Configuration section has the main settings of crm. Company Details, Currency, O
 * Edit the data for the following fields:
 
 
-*     Company Logo: Select a logo image from your personal computer by clicking on the Choose File button.
-*     Company Name: The name of your company.
-*     Address: Enter the address of your company.
-*     City: Enter the city, where your company is based.
-*     State: Enter the state, where your company is based.
-*     Postal Code: Enter the postal code for the location of your company.
-*     Country: Enter the country, where your company is based.
-*     Phone: Enter the phone number of your company.
-*     Fax: Enter the fax of your company.
-*     Website: Enter your company’s website.
+* Company Logo: Select a logo image from your personal computer by clicking on the Choose File button.
+* Company Name: The name of your company.
+* Address: Enter the address of your company.
+* City: Enter the city, where your company is based.
+* State: Enter the state, where your company is based.
+* Postal Code: Enter the postal code for the location of your company.
+* Country: Enter the country, where your company is based.
+* Phone: Enter the phone number of your company.
+* Fax: Enter the fax of your company.
+* Website: Enter your company’s website.
 
 
 ![Company Details](http://cdn.radus28.com/media/train/vtiger%20settings/Company%20Details.png)
@@ -153,11 +153,11 @@ Here you can add
 Edit the following options:
 
 
-*     Server Name: mail.example.com (we need to add a domain name)
-*     User Name: Enter a email account to be used. This is the email account created in the previous step.
-*     Password: Enter the password for the email account
-*     From Email: Enter a email account again
-*     Requires Authentication: Check the box.
+*  Server Name: mail.example.com (we need to add a domain name)
+*  User Name: Enter a email account to be used. This is the email account created in the previous step.
+*  Password: Enter the password for the email account
+*  From Email: Enter a email account again
+*  Requires Authentication: Check the box.
 
 After save the changes, The system will automatically reconfigure your vtiger installation and 
 enable the use of SMTP for the mail service of your website.
