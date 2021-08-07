@@ -173,7 +173,18 @@ In Add value Popup we can select a color for the picklist value.
 
 ![Add Picklist Color](http://cdn.radus28.com/media/train/vtiger%20settings/picklist%20color.png)
 
-after than we can assign a role to values it's called Role based picklist
+after that we can assign a role to values it's called Role based picklist
 
 ![Role based Picklist](http://cdn.radus28.com/media/train/vtiger%20settings/Role%20based%20picklist.png)
+
+## Picklist Dependency 
+
+![Add Picklist Configurations](http://cdn.radus28.com/media/train/vtiger%20settings/Add%20Picklist%20Dependancy.png.png)
+
+Picklist Dependency is a feature that helps in specifying the details of the field being selected,
+There will be needed a module, a source field, and a target field to make up a new Picklist Dependency.
+Select the desired targets (once selected, they get marked by a tick and blue highlight for the ease) and Save.
+
+![Dependancy Configurations](http://cdn.radus28.com/media/train/vtiger%20settings/Dependancy%20Configuration.png)
+
 
