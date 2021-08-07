@@ -103,10 +103,13 @@ Here we can **Add** or **Enable / Disable**  modules
 We can add fields and Block here
 
 ![Fields and Layouts](http://cdn.radus28.com/media/train/vtiger%20settings/add%20block%20and%20custome%20field.png)
+
 Add Block
 ![Add Block](http://cdn.radus28.com/media/train/vtiger%20settings/Add%20block%20popup.png)
+
 Add Fields
 we need fill the fields and check boxes to complete the add a field.
+
 ![Add Custom Fields](http://cdn.radus28.com/media/train/vtiger%20settings/add%20custom%20field.png)
 
 ## Configurations
@@ -183,6 +186,7 @@ after that we can assign a role to values it's called Role based picklist
 
 Picklist Dependency is a feature that helps in specifying the details of the field being selected,
 There will be needed a module, a source field, and a target field to make up a new Picklist Dependency.
+
 Select the desired targets (once selected, they get marked by a tick and blue highlight for the ease) and Save.
 
 ![Dependancy Configurations](http://cdn.radus28.com/media/train/vtiger%20settings/Dependancy%20Configuration.png)
