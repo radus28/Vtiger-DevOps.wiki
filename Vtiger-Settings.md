@@ -178,7 +178,7 @@ enable the use of SMTP for the mail service of your website.
 
 ### Picklist Fields and Values
 
-Picklists is the name of Drop down fields in the CRM.  It can be single value or multi select picklist. These are custom developed dropdowns usign select2 javascript library on the top of HTML dropdowns.
+Picklists is the name of Drop down fields in the CRM.  It can be single value or multi select picklist. These are custom developed dropdowns with select2 javascript library on the top of HTML dropdowns.
 
 Here we can add picklist fields values and picklist related settings.
 
