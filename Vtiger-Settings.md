@@ -40,6 +40,11 @@ Enter the information for our new user.we need fill the mandatory fields to comp
 5. User Address: Enter the address of the new user.
 6. User Photograph: Upload a picture for the new user.
 
+**Add a Admin User**
+If we want an user as admin enabled the Admin checkbox option
+
+![Add Admin User](http://cdn.radus28.com/media/train/vtiger%20settings/Add%20Admin.png)
+
 ### Roles
 To create new role in vtiger, 
 ![Role](http://cdn.radus28.com/media/train/vtiger%20settings/roles.png)
@@ -142,12 +147,18 @@ Configuration section has the main settings of crm. Company Details, Currency, O
 
 Here you can add 
 
-* Helpdesk Support Email-Id : Enter the support email
+* Helpdesk Support Email-Id : This will be the email the Support Requests will be sent & received into CRM
 * Helpdesk Support Name : Enter the Support Name
-* Maximum Upload Size (Max 5MB) : Here we can decide the maximum file upload size for document
-* Default Mode : Select the default mode from the given picklist
-* Maximum text length in List View : Enter maximum text length for list view column
+* Maximum Upload Size (Max 5MB) : Here we can decide the maximum file upload size for a document
+* Default Mode : Choose a module from Drop down (Picklist) to set the default page / landing page loads immediately after login. 
+Example, if you choose 'Contacts', after login Contacts List view will be loaded. Current 'Dashboard' is default"
+* Maximum text length in List View : We can Shorten or lengthen the text in list view.For an example I put Length = 10 
+![Added Text](http://cdn.radus28.com/media/train/vtiger%20settings/List%20view%20text%20%20length%20.png) 
+Result 
+![Length result](http://cdn.radus28.com/media/train/vtiger%20settings/Length%20result.png)
+
 * Maximum entries per page in List View : Enter maximum records for a pagination
+
 
 ### Outgoing Server
 
@@ -189,6 +200,10 @@ There will be needed a module, a source field, and a target field to make up a n
 
 Select the desired targets (once selected, they get marked by a tick and blue highlight for the ease) and Save.
 
-![Dependancy Configurations](http://cdn.radus28.com/media/train/vtiger%20settings/Dependancy%20Configuration.png)
+![Dependency Configurations](http://cdn.radus28.com/media/train/vtiger%20settings/Dependancy%20Configuration.png)
+If we put like above image result should be like this
+![Dependency Example 1](http://cdn.radus28.com/media/train/vtiger%20settings/Dependancy%20examples.png)
+
+![Dependency Example 2](http://cdn.radus28.com/media/train/vtiger%20settings/Dependency%20results%202.png)
 
 
