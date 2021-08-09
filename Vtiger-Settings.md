@@ -208,4 +208,22 @@ If we put like above image result should be like this
 
 ![Dependency Example 2](http://cdn.radus28.com/media/train/vtiger%20settings/Dependency%20results%202.png)
 
+# Workflows
 
+Workflows are used to automate Business Processes. Example, approving a Purchase order to send supplies.
+
+Create workflows : Settings > Automation > Workflows, Choose module, then click "Add Workflow" button.
+
+![Workflow](http://cdn.radus28.com/media/train/vtiger%20settings/Workflow.png)
+
+### Update fields
+
+An entity module's fields can be auto populated / updated when a workflow condition is met
+
+[How to add a workflow - Update field?](https://drive.google.com/file/d/13R3TJDuqfn4kKl0-bpwXt7x7RW4QJHiM/view?usp=sharing)
+
+### Send email
+
+Emails can be sent through workflows
+
+[How to add a Workflow - Send email?](https://drive.google.com/file/d/11VUR5o1IauQcrV47S6I-k3EZtP25WeJw/view?usp=sharing)
