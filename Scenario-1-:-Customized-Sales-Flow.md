@@ -1,4 +1,4 @@
-Ultratech is a Tele-Shop which provides Electronics Goods to the market. It offers a vast range of products like phone, laptop, micro wave, washing machine, desktop, music system, etc.They need a system for manage product details and sales flow.
+Ultratech is a Tele-Shop which provides Electronics Goods to the market. It offers a vast range of products computer & communication, kitchen electrical, Home electrical etc.They need a system for manage product details and sales flow.
 
 As per the Requirement, The steps are given below,
 
