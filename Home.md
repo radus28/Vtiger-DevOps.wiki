@@ -13,17 +13,16 @@ Welcome to the Vtiger Development wiki! The code base used here is a custom vers
   * Check below videos of visual demonstration
     * [Part I](https://drive.google.com/file/d/1El5eiZ3EqXHQzX6fw_BLTTxsDKx5TCp3/view?usp=sharing)
     * [Part II](https://drive.google.com/file/d/1XnZqFp7_5eDixhTZYq-1b1ofa6Dbz5U0/view?usp=sharing)
+  * Practice
+    * [Scenario #1 - Customized Sales Flow](https://github.com/radus28/Vtiger-DevOps/wiki/Scenario-1-:-Customized-Sales-Flow)
 
-* Developer Documents
+* Code
   * [Development Basics](https://github.com/radus28/vt.training/wiki/Development-Basics)
   * [Request and Routing](https://github.com/radus28/Vtiger-DevOps/wiki/Vtiger-Request-&-Routing)
   * [MVC and Module structure](https://github.com/radus28/Vtiger-DevOps/wiki/MVC-and-Module-Structure)
-
-* [Sample Scripts](https://github.com/radus28/vt.training/blob/master/README.md)
-
-* Scenarios
-  * [Scenario #1 - Customized Sales Flow](https://github.com/radus28/Vtiger-DevOps/wiki/Scenario-1-:-Customized-Sales-Flow)
-  * [UIType: Youtube Element](https://github.com/radus28/vt.training/wiki/Trial-Tasks)
+  * [Sample Scripts](https://github.com/radus28/vt.training/blob/master/README.md)
+  * Practice
+    * [UIType: Youtube Element](https://github.com/radus28/vt.training/wiki/Trial-Tasks)
 
 ## Production Environment
 
