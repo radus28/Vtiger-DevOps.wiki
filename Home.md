@@ -16,6 +16,7 @@ Welcome to the Vtiger Development wiki! The code base used here is a custom vers
   * Practice
     * [Scenario #1 - Customized Sales Flow](https://github.com/radus28/Vtiger-DevOps/wiki/Scenario-1-:-Customized-Sales-Flow)
     * [Scenario #2 - Workflow Automation](https://github.com/radus28/Vtiger-DevOps/wiki/Scenario-%23-2---Follow-Up-Task-on-Quote-Creation)
+    * [Scenario #3 - User Management & Language](https://github.com/radus28/Vtiger-DevOps/wiki/Scenario-%233-:-User-Management-&-Language)
 
 * Code
   * [Development Basics](https://github.com/radus28/vt.training/wiki/Development-Basics)
