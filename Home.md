@@ -21,7 +21,9 @@ Welcome to the Vtiger Development wiki! The code base used here is a custom vers
 
 * [Sample Scripts](https://github.com/radus28/vt.training/blob/master/README.md)
 
-* [Trial Tasks](https://github.com/radus28/vt.training/wiki/Trial-Tasks)
+* Scenarios
+  * [Scenario #1 - Customized Sales Flow](https://github.com/radus28/Vtiger-DevOps/wiki/Scenario-1-:-Customized-Sales-Flow)
+  * [UIType: Youtube Element](https://github.com/radus28/vt.training/wiki/Trial-Tasks)
 
 ## Production Environment
 
