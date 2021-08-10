@@ -15,6 +15,7 @@ Welcome to the Vtiger Development wiki! The code base used here is a custom vers
     * [Part II](https://drive.google.com/file/d/1XnZqFp7_5eDixhTZYq-1b1ofa6Dbz5U0/view?usp=sharing)
   * Practice
     * [Scenario #1 - Customized Sales Flow](https://github.com/radus28/Vtiger-DevOps/wiki/Scenario-1-:-Customized-Sales-Flow)
+    * [Scenario #2 - Creating Calendar Task on Quote Creation](https://github.com/radus28/Vtiger-DevOps/wiki/Scenario-%23-2---Follow-Up-Task-on-Quote-Creation)
 
 * Code
   * [Development Basics](https://github.com/radus28/vt.training/wiki/Development-Basics)
