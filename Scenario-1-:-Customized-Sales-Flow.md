@@ -1,4 +1,4 @@
-Ultratech is a Tele-Shop which provides Electronics Goods to the market. It offers a vast range of products computer & communication, kitchen electrical, Home electrical etc.They need a system for manage product details and sales flow.
+Ultratech is a Tele-Shop which sells Electronics Goods to the market. It offers a vast range of products computer & communication, kitchen electrical, Home electrical etc.They need a system for manage product details and sales flow.
 
 As per the Requirement, The steps are given below,
 
@@ -34,8 +34,8 @@ Fields
 7. Description 
 8. Quantity
 9. Re Order Level
-10.Quantity Per Unit
-11.Product Image
+10. Quantity Per Unit
+11. Product Image
 
 Load relevant sub category on Category selection.
 
