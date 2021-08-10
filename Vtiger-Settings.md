@@ -39,6 +39,7 @@ Enter the information for our new user.we need fill the mandatory fields to comp
 4. More Information: Additional information for the new user.
 5. User Address: Enter the address of the new user.
 6. User Photograph: Upload a picture for the new user.
+7. User language: We can select a language for the entire system.
 
 **Add a Admin User**
 If we want an user as admin enabled the Admin checkbox option
