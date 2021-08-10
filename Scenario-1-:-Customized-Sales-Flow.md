@@ -32,6 +32,10 @@ Fields
 5. Cost price
 6. Tax
 7. Description 
+8. Quantity
+9. Re Order Level
+10.Quantity Per Unit
+11.Product Image
 
 Load relevant sub category on Category selection.
 
