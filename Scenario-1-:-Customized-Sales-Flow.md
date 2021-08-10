@@ -2,18 +2,18 @@ Ultratech is a Tele-Shop which provides Electronics Goods to the market. It offe
 
 As per the Requirement, The steps are given below,
 
-### Dealers/Company 
-Organizations module can be used as Dealers.
+### Customer/Company 
+Organizations module can be used as Customer/Company.
  
 Fields
-1. Organization name (Dealers Name) Example : Sony Pvt.Ltd, Dell, Apple,
+1. Organization name (Customer Name)
 2. Primary email
 3. Phone
 4. Mobile
 5. Billing Address - street, city, state, zip, country 
-6 Customer Type- Picklist ( Individual, Company, Organizations, Government)
+6. Customer Type- Picklist-(_Dropdown_) ( Individual, Company, Organizations, Government)
 
-### Customer
+### Contact
 Contacts module can be used as customer of organizations, Contacts maybe direct customers without an organization.
 
 Fields:
