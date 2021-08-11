@@ -17,6 +17,8 @@ Welcome to the Vtiger Development wiki! The code base used here is a custom vers
     * [Scenario #1 - Customized Sales Flow](https://github.com/radus28/Vtiger-DevOps/wiki/Scenario-1-:-Customized-Sales-Flow)
     * [Scenario #2 - Workflow Automation](https://github.com/radus28/Vtiger-DevOps/wiki/Scenario-%23-2---Workflow-Automation)
     * [Scenario #3 - User Management & Language](https://github.com/radus28/Vtiger-DevOps/wiki/Scenario-%233-:-User-Management-&-Language)
+    * [Scenario #4 - Email handling](https://github.com/radus28/Vtiger-DevOps/wiki/Scenario-%234---Email-handling-in-CRM)
+    * [Campaigns & Webforms](https://github.com/radus28/Vtiger-DevOps/wiki/Scenario-%235---Marketing-Campaign-management)
 
 * Code
   * [Development Basics](https://github.com/radus28/vt.training/wiki/Development-Basics)
