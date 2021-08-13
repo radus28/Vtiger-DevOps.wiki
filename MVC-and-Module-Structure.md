@@ -61,10 +61,24 @@ Now time to check Settings module ..
 
 1. Actions - The **controller** Classes to perform  actions. Example, Save, Delete, MassSave, Search and many more
 2. Views - Responsible to display Contents. In vtiger contents are rendered through Smarty Templates
-3. Models - All Backend / Database operations Happens here
+3. Models - All Back end / Database operations Happens here
+
+**Auto Loading**
+
+Auto Loading happens using PHP's spl_autoload_register() method at
+
+`includes/Loader.php`
+
+Class and file names follow below conventions
+
+File path : MODULE-NAME/TARGET/FILE
+
+Example : Contacts/actions/Save.php
+
+Class name : `Contacts_Save_Actions {}`
 
 ### Views
-Take and example of a Detail View http://localhost/v72train/index.php?module=**Accounts**&view=**Detail**&**record**=73&app=MARKETING
+Take and example of a Detail View http://localhost/v72train/index.php?module=Accounts&view=Detail&record=73&app=MARKETING
 
 This request is routed to 
 
@@ -72,11 +86,11 @@ This request is routed to
 
 And class _Accounts_Detail_View_
 
-This class Extended _Vtiger_Detail_View_ from 
+This class Extended _Vtiger_Detail_View_  class from 
 
 `modules/Vtiger/views/Detail.php`
 
-There the _contstructor() Exposes all relevant methods as shown below
+And the `__contstructor()` Exposes all relevant methods as shown below
 
 `	function __construct() {`
 
@@ -170,10 +184,20 @@ Note if no Record.php foundunder Contacts/models (MODULE-NAME/models) folder, re
 
 In this case Contact has it with Class name **_Contacts_Record_Model_** 
 
-But save() method not exists, so it is called from it's Parent **_Vtiger/models/Record.php_**
+But save() method not exists, so it is called from it's Parent **_Vtiger/models/Record.php_** which calls
 
 `Vtiger_Record_Model->save() `
 
-is finally called.
+then it calls 
 
-THESE ARE CORE FILES AND MODIFICATION IS NOT REDOMMENDED
+`$this->getModule()->saveRecord($this);`
+
+From
+
+
+`modules/Vtiger/models/Module.php`
+
+**IMPORTANT**
+
+1. REMEMBER THE WAY TO DEBUG THE ACTIONS OR VIEWS. THERE CAN BE MORE **TRICKY REQUESTS **THAN THIS
+2. THESE ARE CORE FILES AND MODIFICATION IS NOT RECOMMENDED
