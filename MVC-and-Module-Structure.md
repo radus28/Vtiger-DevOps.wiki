@@ -56,3 +56,124 @@ Now time to check Settings module ..
   * Workflows
   * SMS configuration
   * Outgoing mail configuration
+
+## How MVC works
+
+1. Actions - The **controller** Classes to perform  actions. Example, Save, Delete, MassSave, Search and many more
+2. Views - Responsible to display Contents. In vtiger contents are rendered through Smarty Templates
+3. Models - All Backend / Database operations Happens here
+
+### Views
+Take and example of a Detail View http://localhost/v72train/index.php?module=**Accounts**&view=**Detail**&**record**=73&app=MARKETING
+
+This request is routed to 
+
+`modules/Accounts/views/Detail.php`
+
+And class _Accounts_Detail_View_
+
+This class Extended _Vtiger_Detail_View_ from 
+
+`modules/Vtiger/views/Detail.php`
+
+There the _contstructor() Exposes all relevant methods as shown below
+
+`	function __construct() {`
+
+		`parent::__construct();`
+
+		`$this->exposeMethod('showDetailViewByMode');`
+
+		`$this->exposeMethod('showModuleDetailView');`
+
+		`$this->exposeMethod('showModuleSummaryView');`
+
+		`$this->exposeMethod('showModuleBasicView');`
+
+		`$this->exposeMethod('showRecentActivities');`
+
+		`$this->exposeMethod('showRecentComments');`
+
+		`$this->exposeMethod('showRelatedList');`
+
+		`$this->exposeMethod('showChildComments');`
+
+		`$this->exposeMethod('getActivities');`
+
+		`$this->exposeMethod('showRelatedRecords');`
+	`}`
+
+And Request goes to process() Function
+
+	`function process(Vtiger_Request $request) {`
+
+		`$mode = $request->getMode();`
+
+		`if(!empty($mode)) {`
+
+			`echo $this->invokeExposedMethod($mode, $request);`
+			`return;`
+		`}`
+
+
+		`$currentUserModel = Users_Record_Model::getCurrentUserModel();`
+
+		`if ($currentUserModel->get('default_record_view') === 'Summary') {`
+
+			`echo $this->showModuleBasicView($request);`
+
+		`} else {`
+
+			`echo $this->showModuleDetailView($request);`
+
+		`}`
+
+	`}`
+
+If $mode is empty it goes to default DetailView or SummaryView
+  Else
+   Calls relevant Exposed Methods
+
+### Actions
+
+Usual Save actions goes to the Module's Save.php Action file Example, in Contacts Edit / Creat View, check the form parameters as shown below
+
+![Save form parameters](http://cdn.radus28.com/media/train/Contact%20Save%20Action.png)
+
+The Save Action Request goes to 
+
+`modules/Contacts/actions/Save.php`
+
+(Contacts_Save_Action)
+
+Extended
+
+`modules/Vtiger/actions/Save.php`
+
+`Vtiger_Save_Action->process($request)`
+
+Then in Line 54
+
+`$recordModel = $this->saveRecord($request);`
+
+it calls saveRecord() from Line 109
+
+Finally in Line 116 it calls
+
+`$recordModel->save();`
+
+The $recordModel is from
+
+`modules/Contacts/models/Record.php`
+
+Note if no Record.php foundunder Contacts/models (MODULE-NAME/models) folder, request will be diverted to **_Vtiger/models/Record.php_**
+
+In this case Contact has it with Class name **_Contacts_Record_Model_** 
+
+But save() method not exists, so it is called from it's Parent **_Vtiger/models/Record.php_**
+
+`Vtiger_Record_Model->save() `
+
+is finally called.
+
+THESE ARE CORE FILES AND MODIFICATION IS NOT REDOMMENDED
