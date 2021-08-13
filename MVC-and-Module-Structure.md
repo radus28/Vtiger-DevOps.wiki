@@ -150,7 +150,9 @@ If $mode is empty it goes to default DetailView or SummaryView
 
 ### Actions
 
-Usual Save actions goes to the Module's Save.php Action file Example, in Contacts Edit / Creat View, check the form parameters as shown below
+Actions goes to the Module's Action file. 
+
+ Example, in Contacts Edit View, below screen shows the hidden form parameters which are submitted to backend.
 
 ![Save form parameters](http://cdn.radus28.com/media/train/Contact%20Save%20Action.png)
 
@@ -158,9 +160,9 @@ The Save Action Request goes to
 
 `modules/Contacts/actions/Save.php`
 
-(Contacts_Save_Action)
+and Class `Contacts_Save_Action`
 
-Extended
+which extends
 
 `modules/Vtiger/actions/Save.php`
 
