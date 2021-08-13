@@ -74,7 +74,7 @@ The classes used to route any requests into vtiger app
 2. Go to process() method. This method handles
   1. Login validation
   2. HTTPS validation
-  3. Then loading Handlers, which is either a Controller or View class
+  3. Then loading Handlers, which is either a Controller or View class. Refer [MVC and Module structure](https://github.com/radus28/Vtiger-DevOps/wiki/MVC-and-Module-Structure)
   4. Finally routes to relevant Handler, which will response with contents via [Smarty Templates](https://www.smarty.net/)
 
 
