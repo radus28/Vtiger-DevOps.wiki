@@ -182,9 +182,9 @@ The $recordModel is from
 
 `modules/Contacts/models/Record.php`
 
-Note if no Record.php foundunder Contacts/models (MODULE-NAME/models) folder, request will be diverted to **_Vtiger/models/Record.php_**
+Note if no Record.php found under Contacts/models (MODULE-NAME/models) folder, request will be diverted to **_Vtiger/models/Record.php_**
 
-In this case Contact has it with Class name **_Contacts_Record_Model_** 
+In this case Contacts module has the class Class name **_Contacts_Record_Model_** 
 
 But save() method not exists, so it is called from it's Parent **_Vtiger/models/Record.php_** which calls
 
