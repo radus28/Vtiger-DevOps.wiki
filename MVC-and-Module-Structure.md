@@ -15,9 +15,14 @@
 
 ![Module Structure](http://cdn.radus28.com/media/train/Module%20Structure.png)
 
-### Entity vs Inventory Modules
+### Module types
 
-Inventory Module is an Entity modules , but logically grouping  modules like "Quotes","Invoice", "SalesOrder" and "PurchaseOrder"  as sub modules.
+There are 2 types
+
+* Extension - Just functionalities such as Emails, SMS, PDF Export
+* Entity - Data/record based modules, such as Contacts, Products etc. Entity type has a special type named "Inventory Modules"
+
+Inventory Module is an Entity module , but logically grouping inventory related modules like "Quotes","Invoice", "SalesOrder" and "PurchaseOrder"  as sub modules.
 
 Inventory Modules have **Line Item block**, which is a special blocks to Include **Products**.
 
