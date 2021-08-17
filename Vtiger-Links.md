@@ -1,8 +1,8 @@
 # Vtiger Links
 
-Links are just method to add buttons, links and external resources such as CSS or JS.
+Links are just a way to add buttons, links and external resources such as CSS or JS into vtiger views.
 
-An entry in `vtiger_links` table will be enough to add an entry
+An entry in `vtiger_links` table is used to add an any of these.
 
 ## Example - Detail View More Button
 
