@@ -6,16 +6,16 @@ An entry in `vtiger_links` table is used to add an any of these.
 
 ## Example - Detail View More Button
 
-If you go to Detail view, in the top right corner you will find a More drop down button, which has several entries such as 'Delete', 'Duplicate' etc..
+In Detail view, in the top right corner there is a [More] drop down button, which has  entries such as 'Delete', 'Duplicate' etc..
 
-To add a custom link an entry should be added into table
+To add a custom link into this More button, an entry should be placed into table
 
 `vtiger_links`
 
-Do not forget increment the primary key of it's sequence table which is sequentially increment the primary key field linkid
+Do not forget increment the primary key of it's sequence table below which is sequentially increment the primary key field linkid
  `vtiger_links_seq`
 
-Sample SQL to insert a link to page "Mandatory"
+Sample SQL to insert a link to view called "Mandatory"
 
 `SET @linkid = (SELECT id FROM vtiger_links_seq)+1;`
 
