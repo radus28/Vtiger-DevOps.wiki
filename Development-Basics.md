@@ -12,6 +12,7 @@ Following materials provide basic understanding of Code and data structures. Any
 
 * [Code Guide](https://drive.google.com/file/d/1aKFXiVvpg5zeQZSQyEMbGEMVDdTnIhB5/view?usp=sharing)
 * [Database Schema](https://drive.google.com/file/d/1I-CxWYhPxmYP2DJn5ltu1cbMj9O6c2bo/view?usp=sharing)
+* [Vtiger Data Structure - ER Diagrams](http://cdn.radus28.com/media/train/vtigerCRM_DataModel.pdf)
 
 
 ## Modules
