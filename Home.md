@@ -27,10 +27,11 @@ Welcome to the Vtiger Development wiki! The code base used here is a custom vers
 
 * Catch up 
   * [Sample Scripts](https://github.com/radus28/vt.training/blob/master/README.md)
-  * Practice
+  * TODO
     * [Add button to Open Web in DetailView](https://github.com/radus28/Vtiger-DevOps/wiki/DetailView-Custom-Button-to-Open-Web-site)
     * [UIType: Youtube Element](https://github.com/radus28/vt.training/wiki/Trial-Tasks)
     * [MandatoryView](https://github.com/radus28/Vtiger-DevOps/wiki/Custom-view---Mandatory-Field-View)
+    * [Custom Action to download PDF](https://github.com/radus28/Vtiger-DevOps/wiki/Custom-Action)
 
 ## Production Environment
 
