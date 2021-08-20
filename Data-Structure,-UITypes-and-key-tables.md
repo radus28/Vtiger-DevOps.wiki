@@ -8,7 +8,8 @@ Vtiger has an Enity-Relational database model. It is used for different purposes
        * vtiger_products for Products module       
        * vtiger_contactdetails for contacts. 
    
-   Check Modules' Class to find the tabless of specific module. Example for Organization `modules/Accounts/Accounts.php`.
+   Check Modules' Class to find the tables of specific module. Example for Organization `modules/Accounts/Accounts.php`.
+   Further check the root Entity class `data/CRMEntity.php`
 2. System configurations /  settings
    *  vtiger_settings_blocks ( Keeps top level menu of Vtiger > Settings )
    *  vtiger_settings_fields (settings menu item)
