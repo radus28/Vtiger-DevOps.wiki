@@ -1,17 +1,22 @@
 ## Database
 
-Vtiger database is an Enity-Relational database. It is used for
+Vtiger has an Enity-Relational database model. It is used for different purposes including below key scenarios..
 
 1. Store Entity records
    * vtiger_crmentity - Primary table for Entity modules, which linked it's PK into an FK of Module Tables
-   * Module Table - with module name as suffix as vtiger_[MODULE]. Example vtiger_products for Products module and vtiger_contactdetails for contacts. Check Modules' Class to find the tables of modules. Example for Organization `modules/Accounts/Accounts.php`.
-2. System configuration (Vtiger settings)
+   * Module Table - Store primary record DATA of the module. It has module's name as suffix like vtiger_[MODULE]. Example 
+       * vtiger_products for Products module       
+       * vtiger_contactdetails for contacts. 
+   
+   Check Modules' Class to find the tabless of specific module. Example for Organization `modules/Accounts/Accounts.php`.
+2. System configurations /  settings
    *  vtiger_settings_blocks ( Keeps top level menu of Vtiger > Settings )
    *  vtiger_settings_fields (settings menu item)
 3. Module Configuration
    * vtiger_tabs - Primary Module table
    * vtiger_app2tabs - Sub table to keep parent tabs such as MARKETING, SALES, TOOL etc
    * vtiger_ws_entity - Module representation table for Web services (REST Api).
+   * ... AND MORE ..
 4. Spefic configuration - Store different configuration such as SMTP, SMS Gateway, mailmanager etc..
    * vtiger_currency
    * vtiger_system - Stores SMTP Outgoing 
@@ -19,7 +24,8 @@ Vtiger database is an Enity-Relational database. It is used for
    * vtiger_webforms - To generate web forms such as ContactUs, Subscription or Inquiry
    * vtiger_workflow_... - There are several table with this prefix to store all workflow related details
    * vtiger_eventhandler - Handles system events such as after.save, before.save, after.delete
-5. Picklist Tables - for drop down values. Example vtiger_invoicestatus is keeping values of Invoice>Status field
+   * .. AND MORE ..
+5. Picklist Tables - for drop down values. Example vtiger_invoicestatus stores values of Invoice>Status field
 6. History - Update history is an extension module  **ModTracker**. Tables related to this are
    * vtiger_modtracker_basic
    * vtiger_modtracker_details
@@ -76,7 +82,7 @@ Refer [PearDatabase.php](https://github.com/radus28/v71base/blob/master/include/
 
 ### Sequence Tables
 
-A sequence table is used to increment every entity tables PK. This table ends with suffix '_seq'. Example
+A sequence table is used to increment every entity tables PK. These tables ends with suffix '_seq'. Example
 * vtiger_field -> vtiger_field_seq
 * vtiger_crmentity -> vtiger_crmentity_seq
 * vtiger_links -> vtiger_links_seq
