@@ -13,6 +13,12 @@ Vtiger database is an Enity-Relational database. It is used for
    * vtiger_app2tabs - Sub table to keep parent tabs such as MARKETING, SALES, TOOL etc
    * vtiger_ws_entity - Module representation table for Web services (REST Api).
 4. Spefic configuration - Store different configuration such as SMTP, SMS Gateway, mailmanager etc..
+   * vtiger_currency
+   * vtiger_system - Stores SMTP Outgoing 
+   * vtiger_time_zone
+   * vtiger_webforms - To generate web forms such as ContactUs, Subscription or Inquiry
+   * vtiger_workflow_... - There are several table with this prefix to store all workflow related details
+   * vtiger_eventhandler - Handles system events such as after.save, before.save, after.delete
 5. Picklist Tables - for drop down values. Example vtiger_invoicestatus is keeping values of Invoice>Status field
 6. History - Update history is an extension module  **ModTracker**. Tables related to this are
    * vtiger_modtracker_basic
