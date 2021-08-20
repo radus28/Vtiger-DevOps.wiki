@@ -26,6 +26,7 @@ Welcome to the Vtiger Development wiki! The code base used here is a custom vers
   * [MVC and Module structure](https://github.com/radus28/Vtiger-DevOps/wiki/MVC-and-Module-Structure)
   * [Front end - Smarty and UI](https://github.com/radus28/Vtiger-DevOps/wiki/Vtiger-Front-end)
   * [Vtiger Links](https://github.com/radus28/Vtiger-DevOps/wiki/Vtiger-Links)
+  * [Database and UItypes](https://github.com/radus28/Vtiger-DevOps/wiki/Data-Structure,-UITypes-and-key-tables)
 
 * Catch up 
   * [Sample Scripts](https://github.com/radus28/vt.training/blob/master/README.md)
