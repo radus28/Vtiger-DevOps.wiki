@@ -94,3 +94,11 @@ If a new picklist table is created,
  * Adds an entry in vtiger_picklist
  * Increment the value in vtiger_picklistvalue_seq
 
+## UITypes
+
+* UITypes are field type definition in vtiger. Example
+    * Text - UItype 1
+    * date - UIType 5 or 6
+    * Picklist - UIType 15 or 16
+
+* Refer [UITypes definitions](https://wiki.vtiger.com/index.php/510:UI_Types)
