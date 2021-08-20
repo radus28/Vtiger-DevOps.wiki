@@ -38,4 +38,59 @@ Vtiger database is an Enity-Relational database. It is used for
    * vtiger_fields - Primary Field definition table
    * vtiger_ws_fieldtype - FieldType/UIType definition
    * ws_entity_referencetype - Reference Field (UIType 10,70 etc) definitions
-   * vtiger_blocks - The fields are grouped into fields. Example "General Informatin", "Contact information", "Address Information"
+   * vtiger_blocks - The fields are grouped into fields. Example "General Information", "Contact information", "Address Information"
+
+### Manipulating Database
+
+The database primary class is
+`include/database/PearDatabase.php`
+
+**Sample code **
+Below code can be used anywhere inside a method of Actions / Views / Models or any other vtiger auto loaded class
+
+`global $adb;`
+
+`$result = $adb->pquery("SELECT * FROM vtiger_organizationdetails", array());`
+
+`$num_rows = $adb->num_rows($result);`
+
+`if($num_rows) {`
+
+`$resultrow = $adb->fetch_array($result);// returns first row, call it recursively to get all rows`
+
+`}`
+
+Alternatively the $adb object can be obtained
+
+`$adb =   PearDatabase::getInstance();`
+
+Looping to get all values
+
+`while($row = $adb->fetch_array($result)){`
+
+  `...`
+
+`}`
+
+Refer [PearDatabase.php](https://github.com/radus28/v71base/blob/master/include/database/PearDatabase.php) for further details
+
+### Sequence Tables
+
+A sequence table is used to increment every entity tables PK. This table ends with suffix '_seq'. Example
+* vtiger_field -> vtiger_field_seq
+* vtiger_crmentity -> vtiger_crmentity_seq
+* vtiger_links -> vtiger_links_seq
+and more.
+
+Before inserting a value into main table it increments the seq table using [PearDatabase->getUniqueID($seqname)](https://github.com/radus28/v71base/blob/9e5f8df98b8cce4e6ff3b8cb595b16f80c8950a0/include/database/PearDatabase.php#L1009)
+
+### Picklist tables
+
+If a new picklist table is created,
+ *  it creates 2 tables with the [fieldname] like
+     * vtiger_[FIELDNAME]
+     * vtiger_[FIELDNAME]_seq
+  example in Contacts module Gender (Male | Female). It creates  new table  vtiger_gender AND it's seq table vtiger_gender_seq
+ * Adds an entry in vtiger_picklist
+ * Increment the value in vtiger_picklistvalue_seq
+
