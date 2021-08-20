@@ -87,7 +87,7 @@ END POINT : `https://YOUR-CRM-URL/modules/Mobile/api/wsapi.php`
 
 Retrieving
 
-$data = vtws_retrieve($CRMID, $current_user);
+`$data = vtws_retrieve($CRMID, $current_user);`
 
 Creating
 
