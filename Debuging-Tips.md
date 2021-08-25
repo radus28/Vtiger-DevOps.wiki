@@ -1,20 +1,23 @@
-## Global PHP Erros
-Add following on the top of `config.inc.php`
+##  PHP Debugging
+Add following on the top of `config.inc.php` to debug globally
 
 `ini_set('display_errors', '1');`
 
 `error_reporting(E_ALL & ~E_NOTICE & ~E_DEPRECATED & ~E_STRICT & ~E_WARNING);`
 
+Add same for file level (View / Model) debugging on the top of relevant file
+
 ## Database debugging
 
-For globally debug
+To globally debug
+
 Open `include/Database/PearDatabase.php`
 
 change
 
 `$dieOnError = true;`
 
-In file level (View / Model), add below line
+To debug file level (View / Model), add below line at the top of the file
 
 `$adb->setDieOnError(true);`
 
