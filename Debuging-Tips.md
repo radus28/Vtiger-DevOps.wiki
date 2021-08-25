@@ -21,6 +21,8 @@ To debug file level (View / Model), add below line at the top of the file
 
 `$adb->setDieOnError(true);`
 
+Note, the $adb object should be initialized before this
+
 ## SMTP/ Mail debugging
 Open the file modules/Emails/mail.php and search for
 
