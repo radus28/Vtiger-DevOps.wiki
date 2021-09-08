@@ -46,5 +46,6 @@ This will add a More Link to a custom page "Mandatory"
 
   * DETAILVIEWBASIC - Adds a button directly in Detail view header action area instead of More button
 
+[Code Sample](https://github.com/radus28/Vtiger-DevOps/tree/master/Links)
 
 
