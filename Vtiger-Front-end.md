@@ -71,4 +71,25 @@ Check `layouts/modules/Products/QuantityUpdate.tpl'
 
 				`.....`
 					
+## How CSS works
+
+* Main CSS - Boostrap (libraries/Bootstrap)
+* Custom CSS - layouts/v7/resources/custom.css
+  ** Most of the elements uses classes from this file with combination of Bootstrap. Example
+ `btn addButton btn-default module-buttons`
+  Here 'btn' is from Bootstrap, while 'module-buttons' from custom.css
+* CSS files are loaded in the same way JS files are loaded into pages. Refer below
+
+## How JS is working
+
+* JS files organized into same MVC Structure
+* Loaded in 3 ways
+  * Global - Refer layouts/v7/modules/Vtiger/Header.tpl
+  * Function/View Specific -  Refer vtiger_links table
+  * Module Specific -  Refer modules/Vtiger/views/Basic.php -> getHeaderScripts() 
+* Located into `layouts/modules/MODULE-NAME/resources` . Refer vtiger/resources folder
+* Global JS objects
+  * App - layouts/resources/application.js
+  * Helper - layouts/resources/helper.js
+
 
