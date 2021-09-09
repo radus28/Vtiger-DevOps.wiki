@@ -1,3 +1,5 @@
+#Debugging
+
 ##  PHP Debugging
 Add following on the top of `config.inc.php` to debug globally
 
@@ -32,7 +34,10 @@ Insert the following line, before this MailSend function to get the complete SMT
 
 `$mail->SMTPDebug = 2;`
 
+# Coding guidelines
 
+Use a PHP IDE such as PHPStorm or NetBeans to find available classes or methods.
+Refer [Using vtiger get() and set() method](http://cdn.radus28.com/media/train/Using%20vtiger%20get()%20and%20set()%20functions.webm)
 
 
 
