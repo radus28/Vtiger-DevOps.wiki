@@ -28,7 +28,7 @@ Welcome to the Vtiger Development wiki! The code base used here is a custom vers
   * [Vtiger Links](https://github.com/radus28/Vtiger-DevOps/wiki/Vtiger-Links)
   * [Database and UItypes](https://github.com/radus28/Vtiger-DevOps/wiki/Data-Structure,-UITypes-and-key-tables)
   * [Vtiger API](https://github.com/radus28/Vtiger-DevOps/wiki/Vtiger-API)
-  * [Debugging Tips](https://github.com/radus28/Vtiger-DevOps/wiki/Debuging-Tips)
+  * [Debugging Tips](https://github.com/radus28/Vtiger-DevOps/wiki/Debuging-&-Coding-Tips)
 
 * Catch up 
   * [Sample Scripts](https://github.com/radus28/vt.training/blob/master/README.md)
