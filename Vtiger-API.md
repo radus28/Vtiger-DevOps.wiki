@@ -89,7 +89,7 @@ Retrieving
 
 `$data = vtws_retrieve($CRMID, $current_user);`
 
-*WS CRMID*
+**WS CRMID**
 
 WS(Web Service) CRM ID is a combination of  Webservice ID and CRMID
  1. WebService ID -  from vtiger_ws_entity table
