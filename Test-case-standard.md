@@ -8,7 +8,11 @@ A test should consist following types. Optional type will be based on scenario.
 3. Destructive Test case (Optional) - Decide whether needed
     1. Load testing
     2. Security testing
-  
+
+## Test data  
+* Test data should be prepared for every test case types mentioned above. At least 1 record to Positive and 1 to Negative.
+* Test DATA should cover all options if multiple combinations are needed.
+* Use Excel to keep test data each with Issue No / Testcase ID.  Attach the testcase when attaching test case in the issue.
 
 ## Testcase format
 
@@ -22,7 +26,6 @@ A test should consist following types. Optional type will be based on scenario.
 
 
 ## Bug reporting
-
 Report the bug if 'Status' is 'Failure' with steps to recreate the issue ELSE pass to UAT
 
 
