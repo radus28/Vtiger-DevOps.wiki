@@ -85,8 +85,8 @@ Check `layouts/modules/Products/QuantityUpdate.tpl'
 * JS files organized into same MVC Structure
 * Loaded in 3 ways
   * Global - Refer layouts/v7/modules/Vtiger/Header.tpl
-  * Function/View Specific -  Refer vtiger_links table
-  * Module Specific -  Refer modules/Vtiger/views/Basic.php -> getHeaderScripts() 
+  * Module Specific -  Refer vtiger_links table
+  * Function/View Specific -  Refer modules/Vtiger/views/Basic.php -> getHeaderScripts() 
 * Located into `layouts/modules/MODULE-NAME/resources` . Refer vtiger/resources folder
 * Global JS objects
   * App - layouts/resources/application.js
