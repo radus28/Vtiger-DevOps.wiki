@@ -7,11 +7,11 @@ Vtiger had 3 Types of API which can be used to integerate and sync external reso
 
 ### Rest API
 
-`$username = 'admin'; // You may use any user`
+`$username = 'USER-NAME'; // You may use any user`
 
-`$accessKey = 'VAerAV6pxxxdexX8'; // Obtain from CRM > My Preference > Access Key  (Use admin user to get all privileges`
+`$accessKey = 'ACCESS-KEY'; // Use access key if given by CRM administrator. If you are the Admin, Obtain from CRM > My Preference > Access Key  (Use admin user to get all privileges`
 
-`$endpointurl = 'http://localhost/YOUR-PATH/webservice.php'; // You crm url prepended with webservice.php`
+`$endpointurl = 'http://CRM-URL/webservice.php'; // You crm url prepended with webservice.php`
 
 `/**`
 
