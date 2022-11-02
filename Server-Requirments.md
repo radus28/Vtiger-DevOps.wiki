@@ -1,114 +1,68 @@
 # Vtiger Server specification
 
-Here is the beginers specification of running vtiger7.4.1 production level for a medium enterprise with moderate traffic and data.
- Note, optimizing performance and fault tolerant cannot be assured by this specifications as it should be an evolving procedure.
+Following is a beginers checklist for running vtiger7.4.1 production at level  with moderate traffic and data.
+Note, optimizing server such as performance and fault tolerant cannot be assured by this as it should be an evolving procedure.
 
-## System Requirements
+## Platform stack
 
-* Server platform - EC2 / DigitalOcean / Linode / Azure. We recommend Ubuntu 22.00  ( windows server can be used but all should be optimized by separatly)
+* Server platform - EC2 / DigitalOcean / Linode / Azure.  Ubuntu 22.00 is recommended  ( windows server can be used but all should be optimized by separately)
 * Webserver - Apache2 / nginx
 * PHP 7.4
 * MySQL 8
 
-### PHP extensions
+### PHP 
 
-bcmath
+Make sure below PHP extensions are available 
 
-bz2
-
-Core 
-
-ctype
-
-curl
-
-date
-
-dom
-
-exif
-
-fileinfo
-
-filter
-
-gd
-
-hash
-
-iconv
-
-imap
-
-intl
-
-json
-
-libxml
-
-mbstring
-
-mysqli
-
-mysqlnd
-
-openssl
-
-pcntl
-
-pcre
-
-PDO
-
-pdo_mysql
-
-Phar
-
-posix
-
-readline
-
-Reflection
-
-session
-
-shmop
-
-SimpleXML
-
-soap
-
-sockets
-
-sodium
-
-SPL
-
-standard
-
-sysvmsg
-
-sysvsem
-
-sysvshm
-
-tokenizer
-
-wddx
-
-xml
-
-xmlreader
-
-xmlwriter
-
-xsl
-
-Zend OPcache
-
-zip
-
-zlib
+* bcmath
+* bz2
+* Core 
+* ctype
+* curl
+* date
+* dom
+* exif
+* fileinfo
+* filter
+* gd
+* hash
+* iconv
+* imap
+* intl
+* json
+* libxml
+* mbstring
+* mysqli
+* mysqlnd
+* openssl
+* pcntl
+* pcre
+* PDO
+* pdo_mysql
+* Phar
+* posix
+* readline
+* Reflection
+* session
+* shmop
+* SimpleXML
+* soap
+* sockets
+* sodium
+* SPL
+* standard
+* sysvmsg
+* sysvsem (If [System V IPC](https://docs.oracle.com/cd/E19455-01/806-4750/6jdqdfltg/index.html) is used )
+* sysvshm
+* tokenizer
+* wddx
+* xml
+* xmlreader
+* xmlwriter
+* xsl
+* Zend OPcache
+* zip
+* zlib
 
 ## MySQL / MariaDb
 Disable Strict Standards in my.cnf/my.ini. 
