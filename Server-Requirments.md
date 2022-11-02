@@ -121,8 +121,6 @@ Remove below values from 'sql_mode'
 
 1. RAM - 6GB or more
 2. Disk - SSD (M2 preferred)
-3. Server hardware - Use different servers to run MySQL and Web server to get optimized. Example in AWS. 
-
-       1.[EC2](https://aws.amazon.com/ec2/) - Web server. 
-
-       2.[RDS](https://aws.amazon.com/rds/) or [Aurora](https://aws.amazon.com/rds/aurora/) - For MySQL database
+3. Server hardware - Use different servers to run MySQL and Web server to get optimized. Example, using AWS
+       [EC2](https://aws.amazon.com/ec2/) - Web server
+       [RDS](https://aws.amazon.com/rds/) or [Aurora](https://aws.amazon.com/rds/aurora/) - For MySQL database
