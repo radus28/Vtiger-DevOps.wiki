@@ -1,18 +1,18 @@
 # Vtiger Server specification
 
-Following is a beginers checklist for running vtiger7.4.1 production at level  with moderate traffic and data.
+Following is a beginers checklist for running vtiger 8.2.0 production at level  with moderate traffic and data.
 Note, optimizing server such as performance and fault tolerant cannot be assured by this as it should be an evolving procedure.
 
 ## Platform stack
 
-* Server platform - EC2 / DigitalOcean / Linode / Azure.  Ubuntu 22.00 is recommended  ( windows server can be used but all should be optimized by separately)
+* Server platform - EC2 / DigitalOcean / Linode / Azure.  Ubuntu 22.00 / CentOs 9.0 or more is recommended  ( windows server can be used but optimization should be done separatly)
 * Webserver - Apache2 / nginx
-* PHP 7.4
-* MySQL 8
+* PHP > 8.1
+* MySQL > 8
 
 ### Web server
 
-* Apache - Exclude mod_security to 
+* Apache - It is better to whitelist firewall or mod_security to 
 
   * https://<VTIGER_URL>/webservice.php
 
@@ -81,13 +81,13 @@ Remove below values from 'sql_mode'
 
 ## Hardware requirements
 
-1. RAM - 6GB or more
-2. Disk - SSD (M2 preferred)
+1. RAM - 4GB or more
+2. Disk - SSD (NVMe preferred)
 3. Server hardware - Use different servers to run MySQL and Web server to get optimized. Example, using AWS
        [EC2](https://aws.amazon.com/ec2/) for Web server
        [RDS](https://aws.amazon.com/rds/) or [Aurora](https://aws.amazon.com/rds/aurora/) for MySQL database
 
 ## Scheduled Jobs / CRON
 
-Different vitger functions including sending workflow emails are done through vtiger CRON. It is necessary to schedule CRON or Scheduled jobs.
+Different vitger functions including sending workflow emails are done through vtiger CRON. It is necessary to schedule CRON  jobs, PHP-CLI too needed.
 
