@@ -12,14 +12,14 @@ Any relevant Linux distributions suitable to run Production level LAMP stack, su
 Configuration
 
 * Memory - 6GB (Minimum)
-* Disk - 256GB SSD/m.2 or more
-* Server Hardware / Cloud platform
+* Disk - 256GB SSD/m.2/nvme or more
+* Server / Cloud platform
  
 ## MySQL / MariaDb
 
 Either MySQL or MariaDb as the Database Server
 * MySQL 8.0 (MySQL Version : 5.1  or upper)
-* Mariadb 10
+* OR Mariadb 10
 
 Configuration in my.cnf
  *  storage_engine = InnoDB
@@ -33,9 +33,9 @@ Better keep  strict mode disabled by setting below value
 
 ## PHP
 
-PHP version 7.3 or upper.
+PHP version 8.2 or upper.
 
-_Note, for the moment vtiger has been tested with PHP7.3 and not tested with 7.4. Hope it should work. If not, you have to fix few issue._
+
 
 Install all relevant PHP libraries that is needed for vtiger
 
