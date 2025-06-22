@@ -78,4 +78,4 @@ Here’s a detailed comparison of **Vtiger CRM** and **Odoo CRM** (open-source v
 
 **For pure CRM workflows (marketing → sales → support), Vtiger is stronger. For broader business needs, Odoo scales better.**  
 
-Would you like help setting up either system?
+Would you like help setting up either system? Please contact sales@radus28.com
