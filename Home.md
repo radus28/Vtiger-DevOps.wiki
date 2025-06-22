@@ -41,3 +41,6 @@ Welcome to the Vtiger Development wiki! The code base used here is a custom vers
 ## Production Environment
 
 Refer [https://github.com/radus28/Vtiger-DevOps/wiki/Vtiger-Production-Server-configuration](https://github.com/radus28/Vtiger-DevOps/wiki/Vtiger-Production-Server-configuration)
+
+## Comparing with Odoo CRM
+Comparing [Odoo vs vtiger](https://github.com/radus28/Vtiger-DevOps/wiki/Comparing-Odoo-CRM) CRMs on dedicated solution for standard customer management
